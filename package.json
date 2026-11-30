@@ -7,7 +7,9 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "contract:emit": "prisma contract emit"
+    "contract:emit": "prisma contract emit",
+    "req": "curl http://localhost:3000/products",
+    "health": "curl http://localhost:3000/health"
   },
   "repository": {
     "type": "git",
@@ -21,7 +23,6 @@
   },
   "homepage": "https://github.com/bautistaJuan/inventory-orders-api#readme",
   "dependencies": {
-    "@prisma/client": "^7.10.1",
     "@prisma/orm-postgres": "^8.0.0-rc.25",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
