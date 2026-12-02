@@ -7,9 +7,7 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
-    "contract:emit": "prisma contract emit",
-    "req": "curl http://localhost:3000/products",
-    "health": "curl http://localhost:3000/health"
+    "contract:emit": "prisma contract emit"
   },
   "repository": {
     "type": "git",
