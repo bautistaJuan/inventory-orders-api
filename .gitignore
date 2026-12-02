@@ -1,7 +1,7 @@
 .idea
 node_modules/
 dist/
-notas.md
+SESSION.md
 ideas.md
 README_REFERENCE.md
 .env
