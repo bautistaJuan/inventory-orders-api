@@ -37,5 +37,6 @@ app.post("/products", async (req, res) => {
     }
 });
 
+// TODO: Crear endpoint GET /products/:id para recuperar un producto por ID
 
 export default app;
