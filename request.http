@@ -1,11 +1,21 @@
+## Get
+
 GET http://localhost:3000/products
 
 ### get all products
 GET  http://localhost:3000/products
 
-### Create product
-POST localhost:3000/products
+### Get product by ID
+GET  http://localhost:3000/products/1
+
+
+### Post Section
+POST  http://localhost:3000/products
 Content-Type: application/json
+
 {
-    "
+  "name": "Mate",
+  "description": "Mate negro con cuero",
+  "price": "9.000",
+  "stock": "6"
 }
