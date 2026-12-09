@@ -1,21 +1,42 @@
-## Get
+@baseUrl = http://localhost:3000
 
-GET http://localhost:3000/products
-
-### get all products
-GET  http://localhost:3000/products
+### Get all products
+GET {{baseUrl}}/products
 
 ### Get product by ID
-GET  http://localhost:3000/products/1
+GET {{baseUrl}}/products/2
 
+### Get non-existent product (404)
+GET {{baseUrl}}/products/9999
 
-### Post Section
-POST  http://localhost:3000/products
+### Create a new product
+POST {{baseUrl}}/products
 Content-Type: application/json
 
 {
-  "name": "Mate",
-  "description": "Mate negro con cuero",
-  "price": "9.000",
-  "stock": "6"
+  "name": "Termo",
+  "description": "Stanley Negro con Blanco",
+  "price": 30000,
+  "stock": 1
 }
+
+### Update product partially (PATCH)
+PATCH {{baseUrl}}/products/2
+Content-Type: application/json
+
+{
+  "price": 10500,
+  "stock": 4
+}
+
+### Update product with empty body (400)
+PATCH {{baseUrl}}/products/2
+Content-Type: application/json
+
+{}
+
+### Delete product by ID
+DELETE {{baseUrl}}/products/2
+
+### Confirm deleted product returns 404
+GET {{baseUrl}}/products/1
