@@ -4,7 +4,7 @@
 GET {{baseUrl}}/products
 
 ### Get product by ID
-GET {{baseUrl}}/products/2
+GET {{baseUrl}}/products/3
 
 ### Get non-existent product (404)
 GET {{baseUrl}}/products/9999
@@ -14,10 +14,10 @@ POST {{baseUrl}}/products
 Content-Type: application/json
 
 {
-  "name": "Termo",
-  "description": "Stanley Negro con Blanco",
-  "price": 30000,
-  "stock": 1
+  "name": "Mamadera Avent",
+  "description": "PHILLIPS AVENT",
+  "price": 12000,
+  "stock": 3
 }
 
 ### Update product partially (PATCH)
