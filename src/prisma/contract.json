@@ -172,7 +172,13 @@
                   "id"
                 ]
               },
-              "uniques": []
+              "uniques": [
+                {
+                  "columns": [
+                    "name"
+                  ]
+                }
+              ]
             }
           }
         },
@@ -180,7 +186,7 @@
         "kind": "postgres-schema"
       }
     },
-    "storageHash": "82508aa9183ef397b3d6a94ca825635ed1495cebf0cc3b6021c3aac26aca5411"
+    "storageHash": "dcdd5649b304d684242beb7022b2d7cc45f4a9200a659af8b9c9316ca8d287f5"
   },
   "execution": {
     "executionHash": "5c6e5aa84b642581610d581bc71a0050e76c69fe391fe6a12b05a737e109181c",
