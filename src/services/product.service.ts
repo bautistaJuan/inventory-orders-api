@@ -3,8 +3,8 @@ import {db as prisma} from "../prisma/db";
 const productsQuery = prisma.orm.public.Product;
 
 // Función interna del servicio
-const normalizeText = (text: string): string =>
-    text.trim().replace(/\s+/g, " ").toLowerCase();
+// const normalizeText = (text: string): string =>
+//     text.trim().replace(/\s+/g, " ").toLowerCase();
 
 export interface CreateProductInput {
     name: string;
