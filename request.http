@@ -14,19 +14,19 @@ POST {{baseUrl}}/products
 Content-Type: application/json
 
 {
-  "name": "Mamadera Avent",
-  "description": "PHILLIPS AVENT",
+  "name": "ven",
+  "description": "VENT",
   "price": 12000,
   "stock": 3
 }
 
 ### Update product partially (PATCH)
-PATCH {{baseUrl}}/products/2
+PATCH {{baseUrl}}/products/100
 Content-Type: application/json
 
 {
-  "price": 10500,
-  "stock": 4
+  "price": 10000,
+  "stock": 79
 }
 
 ### Update product with empty body (400)
