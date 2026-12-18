@@ -6,3 +6,7 @@ ideas.md
 README_REFERENCE.md
 .env
 prisma-8.md
+.agents/
+.claude/
+.cursor/
+.devin/
