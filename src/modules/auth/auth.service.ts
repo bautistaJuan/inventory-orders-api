@@ -13,7 +13,7 @@ export const registerUser = async (data: RegisterInput) => {
         name: data.name,
         email: data.email,
         password: hashedPassword,
-        role: data.role,
+        role: "CUSTOMER",
     });
 
     const {password: _, ...userWithoutPassword} = user;
